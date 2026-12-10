@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Manage your student records</p>
+    </header>
+
+    <main>
+
+        <!-- Dashboard Statistics -->
+        <section class="stats">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">3</p>
+            </div>
+
+            <div class="card">
+                <h3>AI & DS</h3>
+                <p id="aiCount">1</p>
+            </div>
+
+            <div class="card">
+                <h3>CSE</h3>
+                <p id="cseCount">1</p>
+            </div>
+
+            <div class="card">
+                <h3>IT</h3>
+                <p id="itCount">1</p>
+            </div>
+        </section>
+
+        <!-- Add Student Form -->
+        <section class="form-section">
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+
+                <input type="number" id="studentId"
+                    placeholder="Student ID" required>
+
+                <input type="text" id="studentName"
+                    placeholder="Student Name" required>
+
+                <select id="department" required>
+                    <option value="">Select Department</option>
+                    <option value="AI&DS">AI&DS</option>
+                    <option value="CSE">CSE</option>
+                    <option value="IT">IT</option>
+                </select>
+
+                <input type="number" id="marks"
+                    placeholder="Marks (0-100)"
+                    min="0" max="100" required>
+
+                <button type="submit" id="submitButton">
+                    Add Student
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Student Records -->
+        <section class="table-section">
+            <h2>Student Records</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Marks</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable"></tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
